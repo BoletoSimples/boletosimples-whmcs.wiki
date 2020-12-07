@@ -1,1 +1,2 @@
-Welcome to the boletosimples-whmcs wiki!
+## Informações adicionais sobre o funcionamento do módulo
+![Customizações sem alterar o código fonte do módulo](https://github.com/BoletoSimples/boletosimples-whmcs/wiki/Customiza%C3%A7%C3%B5es-sem-alterar-o-c%C3%B3digo-fonte-do-m%C3%B3dulo)
